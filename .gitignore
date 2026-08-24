@@ -1,0 +1,41 @@
+# Dependencies & Virtual Environments
+node_modules/
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment & Credentials
+.env
+.env.local
+*.env
+backend/.env
+serviceAccountKey.json
+*.pem
+*.key
+
+# Firebase & Deployment
+.firebase/
+firebase-debug.log*
+firestore-debug.log*
+
+# Builds & Outputs
+dist/
+dist-ssr/
+build/
+uploads/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor & OS files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
